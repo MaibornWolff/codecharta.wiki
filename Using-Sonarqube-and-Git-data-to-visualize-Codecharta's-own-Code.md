@@ -1,4 +1,5 @@
 #WIP
+![flowchart](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/wiki_sonar.scm.png)
 ## Prerequisites
 * npm
 * git
