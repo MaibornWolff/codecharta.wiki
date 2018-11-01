@@ -8,7 +8,7 @@
 
 ## Getting the Sonarqube data
 * Install the latest analysis tools globally `npm i -g codecharta-analysis`
-* Generate visualization data from our CodeCharta Sonarqube analysis `ccsh sonarimport -o sonar.json https://sonarcloud.io de.maibornwolff.codecharta:visualization`. A new file named sonar.json should appear in your working directory. This file can already be opened in the [visualization](https://maibornwolff.github.io/codecharta/visualization/app/index.html?file=codecharta.cc.json). If you want the information from the SCM log we need to continue a bit.
+* Generate visualization data from our CodeCharta Sonarqube analysis `ccsh sonarimport -o sonar.json https://sonarcloud.io de.maibornwolff.codecharta:visualization`. A new file named sonar.json should appear in your working directory. This file can already be opened in the visualization. If you want the information from the SCM log we need to continue a bit.
 
 ## Getting SCM Log Data
 * Clone the repository `git clone https://github.com/MaibornWolff/codecharta.git` and navigate to it `cd codecharta`
