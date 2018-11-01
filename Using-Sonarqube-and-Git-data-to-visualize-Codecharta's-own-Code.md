@@ -16,4 +16,4 @@
 * Parse the log file `ccsh scmlogparser log.txt --input-format GIT_LOG_NUMSTAT_RAW -o git.json -p de.maibornwolff.codecharta:visualization`. You should now see an additional *git.json* which can already be visualized with our visualization tool. It won't contain the Sonarqube data though. We need to merge the data first.
 
 ## Merging sonar.json and git.json
-* Run `ccsh merge --leaf sonar.json git.json > merge.json` which should result in a merge.json file which includes data from both, Sonar and git. You can use the [visualization](https://maibornwolff.github.io/codecharta/visualization/app/index.html?file=codecharta.cc.json) to open *merge.json* and see the combined result of the Sonarqube and SCM data.
+* Run `ccsh merge --leaf sonar.json git.json > merge.json` which should result in a *merge.json* file which includes data from both, Sonar and git. You can use the [visualization](https://maibornwolff.github.io/codecharta/visualization/app/index.html?file=codecharta.cc.json) to open *merge.json* and see the combined result of the Sonarqube and SCM data.
