@@ -1,4 +1,3 @@
-#WIP
 ![flowchart](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/Untitled%20Diagram.svg)
 
 ## Prerequisites
