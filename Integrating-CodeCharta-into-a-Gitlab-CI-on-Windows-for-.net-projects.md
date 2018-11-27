@@ -56,12 +56,12 @@ npm install codecharta-analysis --silent
 & "$CCSH" "sonarimport" "https://mysonarinstance.com" "MyProjectKey" "-u" "$Env:SONAR_TOKEN" "-o" "$ROOT_DIRECTORY\sonar_$Env:CI_BUILD_ID.cc.json"
 ```
 
-6. Add your scripts to your pipeline definition
+6. Add your scripts to your yml pipeline definition
 ```
 
 stages:
 	...
-	-PostProcessing
+	-quality
 	...
 
 PostProcessing:
