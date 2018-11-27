@@ -1,20 +1,20 @@
 ## Prerequisites
 
-* Gitlab CI Pipeline which uses the yml file and runs the builds on a windows machine
-* A sonarqube instance
-* Powershell or similiar (you can replace the ps scripts with other types)
+* Gitlab CI Pipeline which uses the yml file and runs the builds on a windows agent
+* A running Sonarqube server
+* Powershell or similiar
 
 ## Base Configuration
 
-1. Download "SonarScanner for MSBuild" on the build machine. 
-2. Create three new hidden variables in your build pipeline and fill them with the correct values for your sonarqube instance: 
-	* SONAR_USER
-	* SONAR_PW
-	* SONAR_TOKEN
-3. If you use https and your build machine does not trust the certificate import the certificate into your JVM:
-	* visit your SQ in your browser
-	* download/export the certificate of your instance (please use google how to do it in your specific browser)
-	* use the Java keytool to import the certificate e.g. `C:\"Program Files (x86)"\Java\jre1.8.0_40\bin\keytool -importcert -file sonar-cert.cer -alias sonar -keystore C:\"Program Files (x86)"\Java\jre1.8.0_40\lib\security\cacerts`
+1. Download "[SonarScanner for MSBuild](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+MSBuild)" on the build agent.
+ 
+2. Create three new hidden variables in your Gitlab CI configuration:
+	* SONAR_USER: The sonar user for your builds
+	* SONAR_PW: Its password
+	* SONAR_TOKEN: Its Sonarqube API Token
+3. *Optional:* Import the certificate into your build agent's JVM:
+	* Get the certificate by using [openssl](https://superuser.com/questions/97201/how-to-save-a-remote-server-ssl-certificate-locally-as-a-file/641396#641396).
+	* Use the Java keytool to import the certificate e.g. `C:\"Program Files (x86)"\Java\jre1.8.0_40\bin\keytool -importcert -file sonar-cert.cer -alias sonar -keystore C:\"Program Files (x86)"\Java\jre1.8.0_40\lib\security\cacerts`
 4. Create a new powershell script similiar to the following in order to run the analysis:
 ```
 $SQ_RUNNER = "C:\Sonar\sonar-scanner-msbuild\MSBuild.SonarQube.Runner.exe"
