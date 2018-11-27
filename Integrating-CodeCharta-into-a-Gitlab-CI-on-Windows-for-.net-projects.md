@@ -1,7 +1,7 @@
 ## Prerequisites
 
-* Gitlab CI Pipeline which uses the yml file and runs the builds on a windows agent
-* A running Sonarqube server
+* Gitlab CI Pipeline which [uses a yaml configuration file](https://docs.gitlab.com/ee/ci/yaml/) to run the builds on a windows agent
+* A running [Sonarqube server](https://docs.sonarqube.org/7.4/setup/install-server/)
 * Powershell or similiar
 
 ## Base Configuration
