@@ -11,7 +11,7 @@
 2. Create three new hidden variables in your Gitlab CI configuration:
 	* SONAR_USER: The sonar user for your builds
 	* SONAR_PW: Its password
-	* SONAR_TOKEN: Its Sonarqube API Token
+	* SONAR_TOKEN: Its [Sonarqube API token](https://docs.sonarqube.org/7.4/user-guide/user-token/)
 3. *Optional:* Import the certificate into your build agent's JVM:
 	* Get the certificate by using [openssl](https://superuser.com/questions/97201/how-to-save-a-remote-server-ssl-certificate-locally-as-a-file/641396#641396).
 	* Use the Java keytool to import the certificate e.g. `C:\"Program Files (x86)"\Java\jre1.8.0_40\bin\keytool -importcert -file sonar-cert.cer -alias sonar -keystore C:\"Program Files (x86)"\Java\jre1.8.0_40\lib\security\cacerts`
