@@ -21,4 +21,5 @@ Work in progress
 * cd code-maat
 * lein.bat run -l ../junit5/log.txt -c git2 -a revisions > revisions.csv
 * lein.bat run -l ../junit5/log.txt -c git2 -a entity-churn > entity-churn.csv
-*
+* cd ../junit5 
+* ccsh sourcecodeparser . -p junit5 -o scp.json
