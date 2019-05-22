@@ -1,4 +1,4 @@
-CodeCharta can import project metrics from SonarQube. SonarQube can generate a wide variety of project metrics for a variety of languages (see https://docs.sonarqube.org/display/PLUG/Plugin+Library). SonarQube can be used for a local analysis, or it can be added to the build pipeline. In the following the installation and usage of a local sonar server is described.
+CodeCharta can import project metrics from SonarQube. SonarQube can generate a wide variety of project metrics for a variety of languages (see https://docs.sonarqube.org/display/PLUG/Plugin+Library). It can be used for a local analysis, or it can be added to the build pipeline. In the following the installation and usage of a local sonar server is described.
 
 ## Installing Sonar Server
 see also https://docs.sonarqube.org/latest/setup/get-started-2-minutes/
