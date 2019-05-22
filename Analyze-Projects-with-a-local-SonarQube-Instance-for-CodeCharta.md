@@ -67,7 +67,7 @@ sonar-scanner.bat -D"sonar.projectKey=<PROJECT_KEY>" -D"sonar.sources=." -D"sona
 
 Project metrics can be extracted from a Sonar server using the sonarimport of CodeCharta
 
-> ./ccsh sonarimport \<URL> \<PROJECT_ID>
+> ./ccsh sonarimport \<URL> \<PROJECT_KEY>
 
 With: 
 - URL: http://localhost:9000 (default)
