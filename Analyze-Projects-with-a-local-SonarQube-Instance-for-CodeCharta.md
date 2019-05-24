@@ -51,17 +51,18 @@ In order to analyze a C# project, please refer to the SonarQube documentation ht
 5. Download SonarQube Scanner
 6. Extract and add location (of the SonarQube Scanner) to the PATH variable
 7. Execute the following command on Linux/MacOS:
-```
-sonar-scanner \
-  -Dsonar.projectKey=<PROJECT_KEY> \
-  -Dsonar.sources=. \
-  -Dsonar.host.url=<URL> \
-  -Dsonar.login=<TOKEN>
-```
-and for Windows:
-```
-sonar-scanner.bat -D"sonar.projectKey=<PROJECT_KEY>" -D"sonar.sources=." -D"sonar.host.url=<URL>" -D"sonar.login=<TOKEN>"
-```
+    ```
+    sonar-scanner \
+      -Dsonar.projectKey=<PROJECT_KEY> \
+      -Dsonar.sources=. \
+      -Dsonar.host.url=<URL> \
+      -Dsonar.login=<TOKEN>
+    ```
+    and for Windows:
+   ```
+   sonar-scanner.bat -D"sonar.projectKey=<PROJECT_KEY>" -D"sonar.sources=." -D"sonar.host.url=<URL>" - 
+   D"sonar.login=<TOKEN>"
+   ```
 
 ## Extract projects metrics from Sonar Server
 
