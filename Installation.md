@@ -1,9 +1,7 @@
-# Installation
-
-## npm
+# npm
 You might have to run the visualization with `sudo` to access your filesystem when opening a cc.json
 
-### globally (recommended)
+## globally (recommended)
 1. install visualization with `npm i -g codecharta-visualization`
 2. run visualization with `codecharta-visualization`
 <br>
@@ -11,7 +9,7 @@ You might have to run the visualization with `sudo` to access your filesystem wh
 1. install analysis with `npm i -g codecharta-analysis`
 2. run analysis with `ccsh`
 
-### in node_modules
+## in node_modules
 1. install visualization with `npm i codecharta-visualization`
 2. navigate to the codecharta-visualization module `cd node_modules/codecharta-visualization`
 3. run visualization with `npm start`
@@ -22,7 +20,7 @@ You might have to run the visualization with `sudo` to access your filesystem wh
 3. navigate to the binaries `cd public/bin`
 4. run analysis with `./ccsh` or `ccsh.bat`
 
-## github
+# github
 - download the [latest release](https://github.com/MaibornWolff/codecharta/releases) of CodeCharta (codecharta-analysis and codecharta-visualization) for your OS
 - unpack both packages
 <br>
