@@ -23,7 +23,7 @@ You might have to run the visualization with `sudo` to access your filesystem wh
 4. run analysis with `./ccsh` or `ccsh.bat`
 
 ## github
-- download the latest release of CodeCharta (codecharta-analysis and codecharta-visualization) for your OS
+- download the [latest release](https://github.com/MaibornWolff/codecharta/releases) of CodeCharta (codecharta-analysis and codecharta-visualization) for your OS
 - unpack both packages
 <br>
 
