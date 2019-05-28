@@ -2,8 +2,7 @@
 
 ## Prerequisites
 * npm
-* git
-* svn
+* git or svn
 * Java installed and correctly configured
 * bash or similiar
 
