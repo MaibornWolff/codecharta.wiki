@@ -7,18 +7,31 @@ The following screenshots show a possible analysis of [OpenOffice](https://githu
 
 ## How to generate a .csv from SourceMonitor
 1. Open SourceMonitor
+![Step 1](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/1.PNG)
 2. Click File -> New Project
+![Step 2](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/2.PNG)
 3. Select the programming language of the project you want to analyze. Click next.
+![Step 3](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/3.PNG)
 4. Enter a Project File Name. Click next.
-5. Check `Select Source Files by Extension`
+![Step 4](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/4.PNG)
+5. Select `Select Source Files by Extension`
+![Step 5](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/5.PNG)
 6. Select the root of the project and check `All Subdirectories`
+![Step 6](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/6.PNG)
 7. Check the options you want to use. Click next.
-8. Select `New SourceMonitor project format .smproj). Check `Use this format when saving all projects` and press next.
+![Step 7](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/7.PNG)
+8. Select `New SourceMonitor project format .smproj`. Check `Use this format when saving all projects` and press next.
+![Step 8](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/8.PNG)
 9. Check `Create First Project Checkpoint` and enter a Checkpoint Name. Press next. (A checkpoint refers to a specific code-analysis done)
+![Step 9](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/9.PNG)
 10. Press Finish.
+![Step 10](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/10.PNG)
 11. Press Ok to run the code-analysis.
+![Step 11](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/11.PNG)
 12. Left-Click and select your checkpoint
+![Step 12](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/12.PNG)
 13. Click File -> Export Checkpoint Details as CSV
+![Step 13](https://github.com/MaibornWolff/codecharta/blob/master/gh-pages/images/sourceMonitor/13.PNG)
 
 ## How to generate a cc.json from a SourceMonitor .csv
 Windows:
