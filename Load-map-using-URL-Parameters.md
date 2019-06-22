@@ -13,18 +13,22 @@ Additional parameters can be added by appending `&key2=value2 (See examples belo
 
 ### Examples
 
+Use your web-domain
+- `http://yourdomain.com/path_to_cc/index.html?file=something.cc.json`
+
+Use your local codecharta-visualization instance
 - `localhost:3000/?file=something.json`
 
 Load one file and show as single map
-- `http://yourdomain.com/pathtocc/index.html?file=something.cc.json`
-- `http://yourdomain.com/pathtocc/index.html?file=something.cc.json&mode=Single`
+- `localhost:3000/?file=something.cc.json`
+- `localhost:3000/?file=something.cc.json&mode=Single`
 
 Load two different files and by default show first map in single mode
-- `http://yourdomain.com/pathtocc/index.html?file=something.cc.json&file=else.cc.json`
-- `http://yourdomain.com/pathtocc/index.html?file=something.cc.json&file=else.cc.json&mode=Single`
+- `localhost:3000/?file=something.cc.json&file=else.cc.json`
+- `localhost:3000/?file=something.cc.json&file=else.cc.json&mode=Single`
 
 Load two files with different versions of the project and show in delta mode
-- `http://yourdomain.com/pathtocc/index.html?file=oldFile.cc.json&file=newFile.cc.json&mode=Delta`
+- `localhost:3000/?file=oldFile.cc.json&file=newFile.cc.json&mode=Delta`
 
 Load two files and show in multiple mode to set every project as a child underneath a new root folder
-- `http://yourdomain.com/pathtocc/index.html?file=component1.cc.json&file=component2.cc.json&mode=Multiple`
+- `localhost:3000/?file=component1.cc.json&file=component2.cc.json&mode=Multiple`
