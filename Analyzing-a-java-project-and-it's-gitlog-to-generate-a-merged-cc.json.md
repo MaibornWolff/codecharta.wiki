@@ -6,6 +6,8 @@
 * bash or similiar
 
 ## Instructions
+Navigate to the folder that contains the ccsh
+
 ```bash
 # get project of your choice
 git clone https://github.com/junit-team/junit4
