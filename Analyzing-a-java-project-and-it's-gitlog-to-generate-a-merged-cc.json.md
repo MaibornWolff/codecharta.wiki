@@ -22,11 +22,11 @@ git log --numstat --raw --topo-order > ../junit4.git.log
 # generate a cc.json from that git.log
 ./ccsh scmlogparser junit4.git.log -p junit4 -o junit4.git.cc.json --input-format GIT_LOG_NUMSTAT_RAW
 
-# check structures of both cc.jsons to see if the folder structure matches (src is on the same level)
+# check structures of both cc.jsons to see if the folder structures are matching (src is on the same level)
 ./ccsh modify junit4.git.cc.json -p 1
 ./ccsh modify junit4.source.cc.json -p 1
 
-# merge both cc.jsons into one if the matched before, otherwise use modify to adapt the folder structure
+# merge both cc.jsons into one if they matched before, otherwise use modify to adapt the folder structure
 ./ccsh merge junit4.source.cc.json junit4.git.cc.json -o junit4.cc.json
 ```
 
