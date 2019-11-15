@@ -1,1 +1,1 @@
-# Looking for documentation and guides? Check out our [new site](https://maibornwolff.github.io/codecharta/)
+## Looking for documentation and guides? Check out our [new site](https://maibornwolff.github.io/codecharta/)
