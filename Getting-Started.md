@@ -1,45 +1,91 @@
-TODO: this is a work in progress
+Hello upcoming developer,
 
-Explain purpose on main page, make a short reference here
+this guide should introduce you to the core concepts of CodeCharta and provides you an overview of all the different technologies we use.
 
-# Build
+# Branching / Releasing
+We create Pull Requests to master after implementing a feature or fixing a bug. There is no release or development branch. We never push on master directly. There can be exceptions, such as fixing a typo in the Changelog.
 
-* TravisCI
+# Travis CI
+In Travis CI, we defined stages, which group different jobs. Inside a stage, all jobs run in parallel. There is no data persistence between stages, so we have to rebuild our application in each stage. The CI consists of the following stages:
 
-# Analysis (Kotlin)
+- Testing (which runs all the time)
+- Sonar (only run when a PR was merged with master)
+- Deploy (only run when executing the make_release.sh)
 
-* Kotlin
-* Pipes&Filters Architecture. 
-* What are importers, exporters, filters
+### Testing
+- Runs Unit and E2E/UI-Tests
 
-## Important Concepts
+### Sonar
+- Publishes Sonar-Analysis-Results to Sonarcloud.io
 
-* Metrics
+### Deploy
+- Deploys the application in a docker container to the github-pages
+- Publishes the new version on npm
+- Publishes a docker container on Docker Hub (not working atm)
 
-## How to write a new Importer/Exporter/Filter
+# Analysis
+The analysis is a CLI to import, export or filter from all kind of resources.
 
-# Visualization (Typescript)
+### Definitions
 
-## Important Tech
+#### Importer
+- Retrieves metrics from an external source, such as SonarQube and creates a cc.json
 
-* Typescript
-* npm
-* plopjs
-* AngularJs 1.x, specifically what are Components, Services
-* Jest for tests. Tip: Jest can mock everyting
-* ThreeJs for 3d visualization
-* d3 for tree map algorithm and tree hierarchy (parent-child relations)
-* webpack for packing
-* nwjs
+#### Exporter
+- Consumes a cc.json and creates another format, such as CSV
 
-## Important Concepts
+#### Filter
+- Consumes a cc.json and creates another cc.json. A common use case is merging two cc.jsons
 
-* Dependency Injection
-* Observer Pattern (`.subscribe(...)`)
-* 2D Squarified TreeMap
+### Technologies
+- Kotlin
+- Gradle
+- PicoCLI
+- Sonar-Plugins to create our own parsers
+- Pipes & Filters Architecture 
 
-## Coding Conventions from ts-lint:
-* variables with an `_` (underscore) before its name e.g. `_myVariable` is ignored by the *no unused vars* linting rule. Reason: angular uses some variables in html templates. The linter does not recognize them as used.
-* Tip: You can inject services like `fooService` or with `_fooService_`. This is helpful when injecting services which only get used in the template. Example: `constructor(private _myService_ : MyService) ... // linting succeeds`, devs "know" it is template bound
-* template bound variables should be prefixed with an `_` (underscore)
-* NearW: functions with no member-access are declared `public` now (they were `public` by default before anyway). Inform team to check files from time to time, if some functions can be declared private
+### Building
+- `gradlew.bat build` or `./gradlew build`
+
+# Visualization
+The visualization opens a cc.json and displays a city-like landscape based on the folder structure.
+
+### State Management
+We use Redux to manage our state. This way we have a single big state that allows us to have one one-directional data flow at a time. Make yourself familiar with the [core-concepts of redux](https://redux.js.org/introduction/core-concepts) first and check out the chart below after.
+
+**INSERT CHART HERE**
+
+### PlopJS
+In order to reduce the amount of time spent on repetitive work such as creating 5 files for a ui-component, we implemented some plop-templates that will help you with that. Just type `npm run plop` and let the magic take over.
+
+Currently we support the creation of:
+- state service
+- ui-component
+- util static class
+- redux property
+- redux sub-reducer
+
+### Other Technologies
+- Typescript
+- npm
+- AngularJs 1.x, specifically what are Components, Services
+- Jest (Unit Tests)
+- Puppeteer (E2E Tests)
+- ESLint
+- ThreeJs for 3d visualization
+- d3 for tree map algorithm and tree hierarchy (parent-child relations)
+- webpack
+- nwjs
+
+### Important Concepts
+
+- Dependency Injection
+- Observer Pattern (`.subscribe(...)`)
+- 2D Squarified TreeMap
+
+### Building
+There are 3 possible ways to build and run the application. You can run it as a developer with hot-code, which allows you to make changes in the code and see the results in your browser a few seconds later. But you can also build the application yourself and run it in a standalone or in the browser.
+
+- Development: `npm run dev`
+- Standalone: `npm run build` -> `npm start`
+- Web: `npm run build:web` -> Move the created content to a nginx server for example
