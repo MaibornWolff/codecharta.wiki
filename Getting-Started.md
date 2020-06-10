@@ -53,7 +53,8 @@ The visualization opens a cc.json and displays a city-like landscape based on th
 ### State Management
 We use Redux to manage our state. This way we have a single big state that allows us to have one one-directional data flow at a time. Make yourself familiar with the [core-concepts of redux](https://redux.js.org/introduction/core-concepts) first and check out the chart below after.
 
-**INSERT CHART HERE**
+This chart shows the correct way to update the viewModel of a controller.
+![redux](https://user-images.githubusercontent.com/12533626/84276205-5b7f3800-ab32-11ea-80d9-e7e54eddb454.png)
 
 ### PlopJS
 In order to reduce the amount of time spent on repetitive work such as creating 5 files for a ui-component, we implemented some plop-templates that will help you with that. Just type `npm run plop` and let the magic take over.
