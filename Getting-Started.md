@@ -46,6 +46,8 @@ The analysis is a CLI to import, export or filter from all kind of resources.
 
 ### Building
 - `gradlew.bat build` or `./gradlew build`
+- Navigate to `build/distributions` and unzip the zip-folder
+- Navigate to the `build/distributions/codecharta-analysis-VERSION/bin` and execute the ccsh
 
 # Visualization
 The visualization opens a cc.json and displays a city-like landscape based on the folder structure.
