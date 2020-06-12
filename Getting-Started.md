@@ -3,7 +3,7 @@ Hello upcoming developer,
 this guide should introduce you to the core concepts of CodeCharta and provides you an overview of all the different technologies we use.
 
 # Branching / Releasing
-We create Pull Requests to master after implementing a feature or fixing a bug. There is no release or development branch. We never push on master directly. There can be exceptions, such as fixing a typo in the Changelog.
+We create Pull Requests to master after implementing a feature or fixing a bug. There is no release or development branch. We never push on master directly.
 
 # Travis CI
 In Travis CI, we defined stages, which group different jobs. Inside a stage, all jobs run in parallel. There is no data persistence between stages, so we have to rebuild our application in each stage. The CI consists of the following stages:
