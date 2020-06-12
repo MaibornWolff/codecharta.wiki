@@ -1,9 +1,9 @@
 Hello upcoming developer,
 
-this guide should introduce you to the core concepts of CodeCharta and provides you an overview of all the different technologies we use.
+this guide should introduce you to the core concepts of CodeCharta and provides you an overview of all the different technologies we use. Before you start reading this guide, you should have a proper understanding on how our tools work. Try out our [Quick-Start Guide](https://maibornwolff.github.io/codecharta/docs/quick-start-guide/) and analyze your first project. Open the resulting .cc.json in our [demo](https://maibornwolff.github.io/codecharta/visualization/app/index.html?file=codecharta.cc.json&file=codecharta_analysis.cc.json) and explore our features.
 
 # Branching / Releasing
-We create Pull Requests to master after implementing a feature or fixing a bug. There is no release or development branch. We never push on master directly.
+We create Pull Requests to master after implementing a feature or fixing a bug. There is no release or development branch. We never push on master directly. Please take a look at our [contributing guidelines](https://github.com/MaibornWolff/codecharta/blob/master/CONTRIBUTING.md) before you start comitting.
 
 # Travis CI
 In Travis CI, we defined stages, which group different jobs. Inside a stage, all jobs run in parallel. There is no data persistence between stages, so we have to rebuild our application in each stage. The CI consists of the following stages:
@@ -26,6 +26,9 @@ In Travis CI, we defined stages, which group different jobs. Inside a stage, all
 # Analysis
 The analysis is a CLI to import, export or filter from all kind of resources.
 
+### Importing the Project
+Don't import the whole codecharta project to IntelliJ when working on the analysis. Simply import the analysis folder for that. IntelliJ might not able to identify it as a Gradle project otherwise.
+
 ### Definitions
 
 #### Importer
@@ -41,6 +44,10 @@ The analysis is a CLI to import, export or filter from all kind of resources.
 - Kotlin
 - Gradle
 - PicoCLI
+- JUnit
+- Hamcrest
+- Mockito
+- Gson
 - Sonar-Plugins to create our own parsers
 - Pipes & Filters Architecture 
 
@@ -48,6 +55,9 @@ The analysis is a CLI to import, export or filter from all kind of resources.
 - `gradlew.bat build` or `./gradlew build`
 - Navigate to `build/distributions` and unzip the zip-folder
 - Navigate to the `build/distributions/codecharta-analysis-VERSION/bin` and execute the ccsh
+
+### Testing
+- Run `gradlew.bat test` or `./gradlew test` 
 
 # Visualization
 The visualization opens a cc.json and displays a city-like landscape based on the folder structure.
@@ -97,3 +107,9 @@ There are 3 possible ways to build and run the application. You can run it as a 
 - Development: `npm run dev`
 - Standalone: `npm run build` -> `npm start`
 - Web: `npm run build:web` -> Move the created content to a nginx server for example
+
+### Testing
+- Unit-Tests: `npm test`
+- E2E-Tests: `npm run e2e`
+
+For more test options check the `package.json`
