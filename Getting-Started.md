@@ -59,6 +59,9 @@ Don't import the whole codecharta project to IntelliJ when working on the analys
 ### Testing
 - Run `gradlew.bat test` or `./gradlew test` 
 
+### Linting/Formatting
+- `gradlew.bat ktlintApplyToIdea` or `./gradlew ktlintApplyToIdea` (tested in IntelliJ)
+
 # Visualization
 The visualization opens a cc.json and displays a city-like landscape based on the folder structure.
 
