@@ -23,7 +23,7 @@ When you run e2e tests, puppeteers starts a html-server using the built applicat
 
 
 _visualization/jest-puppeteer.config.js_
-```
+```js
 module.exports = {
 	launch: {
 		headless: true,
@@ -46,14 +46,14 @@ Writing and maintaining e2e-tests can be tedious. Selectors, such as classNames 
 **Rule of thumb:** Never use selectors or calls to the page-object in the .e2e.ts-file. Always move them to the page-object.
 
 Example:
-```
+```ts
 public async clickChooser() {
 	await expect(page).toClick("file-panel-component md-select", { timeout: 3000 })
 }
 ```
 Instead of working on the page directly, we can call this methods on the fileChooser-page-object in our test. If we change the name of the component, we only have to adapt the page-object instead of all the tests calling this method.
 
-```
+```ts
 describe("MapTreeViewLevel", () => {
 	let mapTreeViewLevel: MapTreeViewLevelPageObject
 	let searchPanelModeSelector: SearchPanelModeSelectorPageObject
