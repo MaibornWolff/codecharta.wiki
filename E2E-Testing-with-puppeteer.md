@@ -87,7 +87,25 @@ describe("MapTreeViewLevel", () => {
 ```
 
 ## Setup and teardown
+Usually you'd have to setup the server, browser and page yourself. Luckily [jest-puppeteer](https://github.com/smooth-code/jest-puppeteer) provides global variables, such as `page` and automatically handles the setup and teardown for us. No need for boilerplate code in our tests.
 
 ## Stability
+Running e2e-tests can lead to timeouts and race conditions depending on how fast your pc is. This can be quite frustrating across multiple developers and a CI. Therefore increasing the stability is very important to prevent the tests from failing randomly.
+
+**Common reasons the test is failing**
+- Trying to access a selector that is not available (yet)
+- Accessing an old selector and using the data to verify something (reading old classNames and expecting a new className to be set)
+- Fixed delays by calling `waitFor(1000) // wait for 1000ms`
+
+**Best practices**
+- Before accessing a selector, wait until it's available using `await page.waitForSelector(MY_SELECTOR)`
+- When clicking a button, use `expect(page).toClick(MY_SELECTOR, { timeout: 3000 })`. This function awaits the selector for 3s before throwing an error
+- After clicking a button or changing the state, use `waitForSelector()` to verify, that the new state is rendered before continueing
 
 ## Most used functions
+- `page.waitForSelector(MY_SELECTOR)` to avoid race conditions
+- `page.waitForSelector(MY_SELECTOR, { visible: false })` to check, if a HTMLElement is not visible through css (ng-show)
+- `page.waitForSelector(MY_SELECTOR, { hidden: true})` to check, if a HTMLElement is not in the DOM (ng-if)
+- `expect(page).toClick()` or `expect(page).toClick({ button: "right" })` to click on something
+- `page.$eval(SELECTOR, el => el[ATTRIBUTE])` to evaluate one HTMLElement and returning the attribute. Example: `page.$eval(SELECTOR, el => el.className)`
+- `page.$$eval(SELECTOR, elements => elements.map(x => x[ATTRIBUTE]))` to evaluate multiple HTMLElements and returning the attributes in an array. Mostly used when evaluating a list (like the metrics in the dropdown)
