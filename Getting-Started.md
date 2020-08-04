@@ -57,7 +57,10 @@ Don't import the whole codecharta project to IntelliJ when working on the analys
 - Navigate to the `build/distributions/codecharta-analysis-VERSION/bin` and execute the ccsh
 
 ### Testing
-- Run `gradlew.bat test` or `./gradlew test` 
+- Run `gradlew.bat test` or `./gradlew test`
+- Run `gradlew.bat integrationTest` or `./gradlew integrationTest`
+
+**If you want to run the JUnit-4 tests with the IntelliJ-Runner, make sure to go to `File -> Settings ->Build,Execution, Deployment -> Build Tools -> Gradle` and select `Run test using: IntelliJ IDEA`**
 
 ### Linting/Formatting
 - `gradlew.bat ktlintApplyToIdea` or `./gradlew ktlintApplyToIdea` (tested in IntelliJ)
